@@ -4,7 +4,15 @@ A machine-learning regression project that predicts a student's final Mathematic
 
 The project compares Random Forest, XGBoost, and LightGBM models and provides an interactive prediction interface using Streamlit.
 
+## 🚀 Live Application
+
+Try the deployed Student Performance Prediction application:
+
+**[Open Student Performance Prediction App](https://student---performance---prediction-cdgbgumgtgd4swes9rs7x6.streamlit.app/)**
+
+The application allows users to enter student information and receive a predicted Mathematics final grade (G3).
 ## Project Overview
+
 
 - **Problem type:** Regression
 - **Dataset:** UCI Student Performance – Mathematics
