@@ -207,3 +207,18 @@ https://archive.ics.uci.edu/dataset/320/student
 - Explore more robust hyperparameter optimization.
 - Improve generalization using additional student datasets.
 - Enhance the Streamlit interface and prediction explanations.
+
+
+### Application Screenshots
+
+**Home Page**
+
+![Home Page](screenshots/home.png)
+
+**Student Input Form**
+
+![Student Input Form](screenshots/input_form.png)
+
+**Prediction Result**
+
+![Prediction Result](screenshots/prediction_result.png)
